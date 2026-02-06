@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../ms-python.python-2024.14.1-win32-x64"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "ms-python.debugpy-2024.10.0-win32-x64"
+	}
+}
